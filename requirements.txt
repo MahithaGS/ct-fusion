@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+torch
+torchvision
+timm
+pydicom
+numpy
+scipy
+opencv-python
+Pillow
+albumentations
+python-multipart
+
